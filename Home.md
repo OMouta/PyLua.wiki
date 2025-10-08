@@ -1,6 +1,6 @@
 # PyLua Documentation (v0.3 dev)
 
-Welcome to the living docs for the PyLua 0.3 rewrite. This version is a ground-up interpreter for running Python 3.12- on Luau. It’s in active development; see [internalDocs/REWRITE_PLAN.md](../internalDocs/REWRITE_PLAN.md) for the roadmap and supported features.
+Welcome to the living docs for the PyLua 0.3 rewrite. This version is a ground-up interpreter for running Python 3.12- on Luau. It’s in active development; see [internalDocs/REWRITE_PLAN](https://github.com/OMouta/PyLua/tree/master/internalDocs/REWRITE_PLAN) for the roadmap and supported features.
 
 If you’re just looking to try things, the examples below are the best starting point.
 
@@ -32,7 +32,7 @@ lute docs/examples/basics.luau
 
 ## Current API surface
 
-See the full [API documentation](API.md) for details.
+See the full [API documentation](./API) for details.
 
 Create a runtime and run code:
 
@@ -57,17 +57,17 @@ Useful methods:
 
 Deep dives and references:
 
-- [Architecture](./ARCHITECTURE.md)
-- [Lexer](./LEXER.md)
-- [Parser](./PARSER.md) & [AST](./AST.md)
-- [Compiler](./COMPILER.md)
-- [Bytecode](./BYTECODE.md)
-- [Virtual Machine](./VM.md)
-- [Object Model](`./OBJECTS.md)
-- [Built-ins](./BUILTINS.md)
-- [Interop](./INTEROP.md)
-- [Testing](./TESTING.md)
-- [Limitations](./LIMITATIONS.md)
+- [Architecture](./ARCHITECTURE)
+- [Lexer](./LEXER)
+- [Parser](./PARSER) & [AST](./AST)
+- [Compiler](./COMPILER)
+- [Bytecode](./BYTECODE)
+- [Virtual Machine](./VM)
+- [Object Model](`./OBJECTS)
+- [Built-ins](./BUILTINS)
+- [Interop](./INTEROP)
+- [Testing](./TESTING)
+- [Limitations](./LIMITATIONS)
 
 ## Running tests
 

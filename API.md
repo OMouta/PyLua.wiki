@@ -167,7 +167,7 @@ Important limitations (v0.3.0‑dev):
 - Exceptions/try-except not implemented
 - f-strings tokenized; full runtime formatting in progress
 
-See [LIMITATIONS.md](LIMITATIONS.md) for the up-to-date list.
+See [LIMITATIONS](./LIMITATIONS) for the up-to-date list.
 
 ## Version
 

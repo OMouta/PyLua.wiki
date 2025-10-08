@@ -38,5 +38,5 @@ This will make the example above fully supported and enable patterns like event 
 
 See also:
 
-- [API guide](./API.md)
-- [Limitations](./LIMITATIONS.md)
+- [API guide](./API)
+- [Limitations](./LIMITATIONS)

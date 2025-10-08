@@ -35,4 +35,4 @@ Python Source → Lexer → Parser → AST → Compiler → Bytecode → VM → 
 
 ---
 
-See also: [REWRITE_PLAN.md](../internalDocs/REWRITE_PLAN.md) for detailed milestones and checklists.
+See also: [REWRITE_PLAN](https://github.com/OMouta/PyLua/tree/master/internalDocs/REWRITE_PLAN) for detailed milestones and checklists.
